@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/openid-certification/conformance-suite.git",
-  "commit": "dd82c6d92fab7251432e03aeb01686e490c3dcf1",
+  "commit": "2757ef4742a67b8458e0742adda70242fd57fb6d",
   "plan": "openid-federation-entity-joined-to-test-federation-op-test-plan",
   "expectedModules": 20,
   "mongoImage": "mongo:6.0.13@sha256:b415b12f638e2685d06c58ab7fb5943577c50fadec6d9340ef67d21aeac72070"
